@@ -16,6 +16,7 @@ I developed this pipeline in n8n in collaboration with the user of this project,
 - Collaboration Culture Mapping
 - Support Contribution Analysis
 - Budget Resource Distribution (CAPEX / Department / Not Use Budget)
+
 I took the workflow from there and developed it into the final pipeline, including:
 - Reviewing and revising the JavaScript code as requirements evolved.
 - Developing every version of the workflow after the user’s first draft, from the second draft through the latest, including redesigning the node architecture and adding new nodes.
