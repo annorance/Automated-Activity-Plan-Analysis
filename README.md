@@ -9,11 +9,22 @@ The **Automated Annual Activity Plan Analysis** project was built to replace the
 Previously, the team had to open multiple Google Sheets files, merge data manually, calculate totals for activities, initiatives, and KMI/KSI categories, build charts one by one, and compile reports manually. Through an **n8n** workflow leveraging various nodes such as OpenAI, JavaScript, and QuickChart, the entire process now runs **100% automatically** with just a single click ("Execute Workflow")--reducing a process that previously took over **8 hours to just 3–5 minutes**, with zero manual editing required.
 
 ## 🛠️ My Role
-I independently developed an end-to-end automation pipeline using n8n to replace a manual, multi-department Activity Plan reporting process. This included:
-- Preprocessing and cleaning raw data across departments (removing blank rows/columns and correcting minor errors such as typos in department names).
-- Building the core workflow with AI integration (OpenAI/ChatGPT) for text-based analysis.
-- Developing custom analytics logic for key insights such as busiest/least busy month detection, budget resource distribution, and activity breakdown by weight and category.
-- Implemented automated data visualization using the QuickChart API, and built an automated HTML reporting system with Gmail-based delivery
+I developed this pipeline in n8n in collaboration with the user of this project, who defined the analysis needs and reviewed the results to keep them aligned with business needs. The user created the first draft of the workflow and wrote the JavaScript logic for six analyses, since he knew which calculations were needed:
+- Activities and Initiatives per DIC
+- Focus Theme per DIC
+- KMI & KSI and Dimension Mapping
+- Collaboration Culture Mapping
+- Support Contribution Analysis
+- Budget Resource Distribution (CAPEX / Department / Not Use Budget)
+I took the workflow from there and developed it into the final pipeline, including:
+- Reviewing and revising the JavaScript code as requirements evolved.
+- Developing every version of the workflow after the user’s first draft, from the second draft through the latest, including redesigning the node architecture and adding new nodes.
+- Preprocessing and cleaning raw data across departments together with the user (removing blank rows/columns and correcting minor errors such as typos in department names).
+- Integrating AI (OpenAI/ChatGPT) and engineering the prompts together with the user for duplicate activity detection and QCDSME classification.
+- Adding analyses such as activity breakdown by weight and category, and activity count by weight per month with busiest/least busy month detection.
+- Implementing automated data visualization with the QuickChart API, and building the automated HTML reporting system with Gmail-based delivery.
+- Reviewing the results with the user to make sure the output answered the business questions.
+
 ---
 
 ## 🎯 **Key Features**
@@ -199,4 +210,7 @@ No more manual merging, chart editing, or copy-pasting.
 ## 🙌 Acknowledgements
 
 This pipeline was built with the aim of helping the management team and related departments compile the Activity Plan more consistently, quickly, and accurately.
-Contributors: the Manufacturing, Development and Planning Department that developed the workflow, and the Annual Plan 2026 Committee Team who provided input during development — PT Kalbe Morinaga Indonesia.
+Contributors: 
+- The Manufacturing, Development, and Planning Department, which developed the workflow. The user of this project, a member of this department, drafted the first version of the workflow, wrote the JavaScript logic for the analyses, and reviewed the results throughout development.
+- The Annual Plan 2026 Committee Team, who provided input during development.
+— PT Kalbe Morinaga Indonesia.
