@@ -3,7 +3,10 @@
 *Transforming manual spreadsheet processing into a fully automated multi-department analytical pipeline*
 
 ## 🚀 Overview
-<img width="514" height="313" alt="image" src="https://github.com/user-attachments/assets/e003e289-c989-46d4-adae-fdadabd7a094" />
+<p align="center">
+  <img width="514" height="313" alt="image" src="https://github.com/user-attachments/assets/e003e289-c989-46d4-adae-fdadabd7a094" />
+</p>
+
 
 
 The **Automated Annual Activity Plan Analysis** project was built to replace the manual process of merging, cleaning, analyzing, and reporting the *Annual Activity Plan* across departments.
